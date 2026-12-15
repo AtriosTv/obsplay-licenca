@@ -1,14 +1,16 @@
 {
-  "versao": "1.18.1",
+  "versao": "1.18.2",
   "novidades": [
-    "playoutbr atualizado."
+    "Nova janela de Programação: monte as playlists dos próximos dias, com calendário, navegador de vídeos e conferência, e envie para o ar quando quiser. Com horário fixo na primeira linha, a playlist começa sozinha na hora marcada.",
+    "Logo por linha: escolha quais linhas vão ao ar com ou sem a marca d'água.",
+    "GC: ajuste de altura, lado e tamanho para todos os GCs, o placar e a marca d'água."
   ],
-  "data": "2026-11-21",
+  "data": "2026-12-15",
   "arquivos": [
     {
       "caminho": "bin/64bit/obsplay.dll",
       "baixar": "obsplay.dll",
-      "sha256": "ac826fde6a281fd49e4bdd5d892b7c56f23dff6dc1bb7b79928dabc1fb2689bc"
+      "sha256": "0cf90ba574dbb34f64edbaebc0fddefe476728e383e9efa7953d8ef0f2fb1cea"
     }
   ]
 }
