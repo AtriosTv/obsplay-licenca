@@ -1,16 +1,16 @@
 {
-  "versao": "1.18.2",
+  "versao": "1.18.3",
   "novidades": [
-    "Nova janela de Programação: monte as playlists dos próximos dias, com calendário, navegador de vídeos e conferência, e envie para o ar quando quiser. Com horário fixo na primeira linha, a playlist começa sozinha na hora marcada.",
-    "Logo por linha: escolha quais linhas vão ao ar com ou sem a marca d'água.",
-    "GC: ajuste de altura, lado e tamanho para todos os GCs, o placar e a marca d'água."
+    "Tempo dos programas: duas caixas novas mostram a contagem regressiva até o próximo programa e o tempo do programa no ar. Quando o programa sai, o resultado fica na caixa: em verde o tempo que sobrou, em vermelho o estouro.",
+    "Teclas de atalho: as funções do playoutbr (Take, Stop, Pausa, GC, Logo e outras) agora podem ter teclas em Configurações do OBS → Teclas de atalho. Também há a opção \"Enter = Take\" nas Configurações do playoutbr.",
+    "Modo Manual: nova opção nas Configurações para voltar sozinho ao Automático depois do Play."
   ],
-  "data": "2026-12-15",
+  "data": "2026-12-16",
   "arquivos": [
     {
       "caminho": "bin/64bit/obsplay.dll",
       "baixar": "obsplay.dll",
-      "sha256": "0cf90ba574dbb34f64edbaebc0fddefe476728e383e9efa7953d8ef0f2fb1cea"
+      "sha256": "13b7ab0d4f00342c010d0586098c18126dc650ed10964f9a353919437627e89b"
     }
   ]
 }
