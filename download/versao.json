@@ -1,16 +1,15 @@
 {
-  "versao": "1.18.3",
+  "versao": "1.18.4",
   "novidades": [
-    "Tempo dos programas: duas caixas novas mostram a contagem regressiva até o próximo programa e o tempo do programa no ar. Quando o programa sai, o resultado fica na caixa: em verde o tempo que sobrou, em vermelho o estouro.",
-    "Teclas de atalho: as funções do playoutbr (Take, Stop, Pausa, GC, Logo e outras) agora podem ter teclas em Configurações do OBS → Teclas de atalho. Também há a opção \"Enter = Take\" nas Configurações do playoutbr.",
-    "Modo Manual: nova opção nas Configurações para voltar sozinho ao Automático depois do Play."
+    "Religar arquivos: se os vídeos mudarem de pasta, religue um deles e o playoutbr encontra os outros sozinho. Também dá para procurar os arquivos ausentes numa pasta.",
+    "Preview & Trim: agora dá para ouvir o áudio no fone (sem ir para o ar) e tocar o vídeo de novo depois do fim."
   ],
-  "data": "2026-12-16",
+  "data": "2026-12-17",
   "arquivos": [
     {
       "caminho": "bin/64bit/obsplay.dll",
       "baixar": "obsplay.dll",
-      "sha256": "13b7ab0d4f00342c010d0586098c18126dc650ed10964f9a353919437627e89b"
+      "sha256": "18dc303463f7308bc3484320639d821866bcd262c776bd3daab1b25d58be3885"
     }
   ]
 }
