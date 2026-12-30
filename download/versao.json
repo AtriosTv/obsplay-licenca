@@ -1,15 +1,14 @@
 {
-  "versao": "1.18.4",
+  "versao": "1.18.5",
   "novidades": [
-    "Religar arquivos: se os vídeos mudarem de pasta, religue um deles e o playoutbr encontra os outros sozinho. Também dá para procurar os arquivos ausentes numa pasta.",
-    "Preview & Trim: agora dá para ouvir o áudio no fone (sem ir para o ar) e tocar o vídeo de novo depois do fim."
+    "playoutbr atualizado."
   ],
-  "data": "2026-12-17",
+  "data": "2026-12-30",
   "arquivos": [
     {
       "caminho": "bin/64bit/obsplay.dll",
       "baixar": "obsplay.dll",
-      "sha256": "18dc303463f7308bc3484320639d821866bcd262c776bd3daab1b25d58be3885"
+      "sha256": "f60b788559bd9566515b56ac3f3f7084c91e9574d968c47257c6d488a45a53c9"
     }
   ]
 }
